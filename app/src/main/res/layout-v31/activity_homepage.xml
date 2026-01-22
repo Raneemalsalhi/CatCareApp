@@ -1,0 +1,198 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".Homepage"
+    android:padding="13dp"
+    android:background="@drawable/homepage">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        tools:ignore="UselessParent">
+
+        <ImageView
+            android:layout_width="60dp"
+            android:layout_height="70dp"
+            android:src="@drawable/cat4"
+            android:layout_gravity="center"
+            android:contentDescription="@string/home_logo">
+        </ImageView>
+
+        <TextView
+            android:layout_width="236dp"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:fontFamily="cursive"
+            android:gravity="center"
+            android:text="@string/home_page"
+            android:textColor="#4f2e1b"
+            android:textSize="50sp"
+            android:textStyle="bold">
+
+        </TextView>
+
+        <TextView
+            android:id="@+id/log_out"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:fontFamily="cursive"
+            android:gravity="end"
+            android:text="@string/log_out"
+            android:textColor="#6a4f32"
+            android:textSize="25sp"
+            android:textStyle="bold">
+        </TextView>
+    </LinearLayout>
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+            <LinearLayout
+                android:id="@+id/l1"
+                android:layout_width="350dp"
+                android:layout_height="100dp"
+                android:orientation="horizontal"
+                android:layout_marginTop="30dp"
+                android:padding="3dp"
+                android:layout_gravity="center"
+                android:background="@drawable/product_pg">
+
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal">
+
+                    <TextView
+                        android:layout_width="256dp"
+                        android:layout_height="82dp"
+                        android:fontFamily="cursive"
+                        android:gravity="center"
+                        android:text="Products Page"
+                        android:textColor="#6a4f32"
+                        android:textSize="40sp"
+                        android:textStyle="bold">
+                    </TextView>
+                    <ImageView
+                        android:layout_width="90dp"
+                        android:layout_height="90dp"
+                        android:src="@drawable/catpro"/>
+                </LinearLayout>
+            </LinearLayout>
+            <LinearLayout
+                android:id="@+id/l2"
+                android:layout_width="350dp"
+                android:layout_height="100dp"
+                android:orientation="horizontal"
+                android:layout_marginTop="30dp"
+                android:padding="3dp"
+                android:layout_gravity="center"
+                android:background="@drawable/product_pg">
+
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal">
+
+                    <TextView
+                        android:layout_width="256dp"
+                        android:layout_height="82dp"
+                        android:fontFamily="cursive"
+                        android:gravity="center"
+                        android:text="Services Page"
+                        android:textColor="#6a4f32"
+                        android:textSize="40sp"
+                        android:textStyle="bold">
+                    </TextView>
+                    <ImageView
+                        android:layout_width="90dp"
+                        android:layout_height="90dp"
+                        android:src="@drawable/catser"/>
+                </LinearLayout>
+            </LinearLayout>
+            <LinearLayout
+                android:id="@+id/l3"
+                android:layout_width="350dp"
+                android:layout_height="100dp"
+                android:orientation="horizontal"
+                android:layout_marginTop="30dp"
+                android:padding="3dp"
+                android:layout_gravity="center"
+                android:background="@drawable/product_pg">
+
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal">
+
+                    <TextView
+                        android:layout_width="256dp"
+                        android:layout_height="82dp"
+                        android:fontFamily="cursive"
+                        android:gravity="center"
+                        android:text="ChatBot"
+                        android:textColor="#6a4f32"
+                        android:textSize="40sp"
+                        android:textStyle="bold">
+                    </TextView>
+
+                    <ImageView
+                        android:layout_width="90dp"
+                        android:layout_height="90dp"
+                        android:src="@drawable/catchat"/>
+                </LinearLayout>
+            </LinearLayout>
+            <LinearLayout
+                android:layout_width="347dp"
+                android:layout_height="147dp"
+                android:layout_gravity="center"
+                android:layout_marginTop="30dp"
+                android:background="@drawable/product_pg"
+                android:orientation="vertical"
+                android:padding="3dp">
+
+                <TextView
+                    android:id="@+id/catTemp"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="cursive"
+                    android:text="Temperature: --"
+                    android:textColor="#6a4f32"
+                    android:textSize="30sp"
+                    android:textStyle="bold"/>
+
+                <TextView
+                    android:id="@+id/catPulse"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="cursive"
+                    android:text="Heart Rate: --"
+                    android:textColor="#6a4f32"
+                    android:textSize="30sp"
+                    android:textStyle="bold" />
+
+                <Button
+                    android:id="@+id/btnRefresh"
+                    android:layout_width="147dp"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="fill"
+                    android:backgroundTint="#6a4f32"
+                    android:fontFamily="cursive"
+                    android:text="Refresh"
+                    android:textColor="#FFFFFF"
+                    android:textSize="22sp"
+                    android:textStyle="bold"/>
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

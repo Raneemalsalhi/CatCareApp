@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".Cart"
+    android:padding="16dp"
+    android:background="@color/brown2">
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+        <ImageButton
+            android:id="@+id/arrowBtn2"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:layout_gravity="center"
+            android:background="@drawable/arrow"
+            android:contentDescription="Go back home"
+            android:scaleType="center">
+        </ImageButton>
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Your Cart"
+            android:gravity="center"
+            android:fontFamily="cursive"
+            android:textStyle="bold"
+            android:textColor="#85705A"
+            android:textSize="40sp"
+            android:paddingBottom="10dp"/>
+    </LinearLayout>
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:contentDescription="@string/cart_items">
+        <LinearLayout
+            android:id="@+id/cartList"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="8dp"/>
+    </ScrollView>
+    <TextView
+        android:id="@+id/totalPrice"
+        android:text="Total: 0.00 OMR"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textSize="20dp"
+        android:textColor="#85705A"
+        android:textStyle="bold"
+        android:layout_marginTop="8dp"
+        android:fontFamily="cursive"/>
+    <Button
+        android:id="@+id/cleaCartBtn"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Clear Out"
+        android:fontFamily="cursive"
+        android:textSize="30sp"
+        android:layout_marginTop="8dp"
+        android:backgroundTint="#85705A"
+        android:textColor="@color/beige"
+        android:textStyle="bold"/>
+</LinearLayout>

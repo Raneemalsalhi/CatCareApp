@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">CatCare</string>
+    <string name="cart_items">Shopping cart items</string>
+    <string name="home_logo">home page logo</string>
+    <string name="home_page">Home Page</string>
+    <string name="log_out">Log Out</string>
+    <string name="hint_type">Type a message...</string>
+    <string name="send">Send</string>
+    <string name="bot_loading">Bot is thinking</string>
+    <string name="network_error">Network error. Please try again!</string>
+</resources>

@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:paddingTop="6dp"
+    android:paddingBottom="6dp"
+    android:orientation="horizontal"
+    android:gravity="start">
+    <ImageView
+        android:id="@+id/botImg"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:background="@drawable/chatbot"
+        android:contentDescription="Bot"
+        android:layout_marginEnd="8dp"/>
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+        <TextView
+            android:id="@+id/textVBot"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:background="@drawable/botbubble"
+            android:padding="12dp"
+            android:text="Bot message.."
+            android:textSize="16sp"
+            android:textColor="@color/white_off"/>
+        <TextView
+            android:id="@+id/timeBot"
+            android:layout_marginTop="4dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="10:12 AM"
+            android:textSize="12sp"
+            android:textColor="#999999" />
+    </LinearLayout>
+</LinearLayout>
